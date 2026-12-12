@@ -1,5 +1,5 @@
 def tambah(a, b):
-    return a + b + 100
+    return a + b + 200
 
 def kurang(a, b):
     return a - b
