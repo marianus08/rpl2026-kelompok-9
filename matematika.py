@@ -1,3 +1,4 @@
+# Fungsi matematika dengan validasi
 def tambah(a, b):
     return a + b
 
