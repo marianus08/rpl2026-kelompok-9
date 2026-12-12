@@ -1,6 +1,5 @@
-# Fungsi matematika dengan validasi
 def tambah(a, b):
-    return a + b
+    return a + b + 100
 
 def kurang(a, b):
     return a - b
@@ -10,6 +9,9 @@ def kali(a, b):
 
 def bagi(a, b):
     if b == 0:
-        return "Error: Tidak bisa dibagi nol"
+        return "Tidak bisa dibagi 0"
     return a / b
+
+def pangkat(a, b):
+    return a ** b
     
